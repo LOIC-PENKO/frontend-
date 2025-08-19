@@ -1,0 +1,38 @@
+{
+  "name": "devops-web-platform-backend",
+  "version": "1.0.0",
+  "description": "Backend for the DevOps Web Platform, allowing developers to manage development environments.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc",
+    "dev": "ts-node-dev src/app.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "pg": "^8.7.1",
+    "mysql": "^2.18.1",
+    "dotenv": "^10.0.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.19.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "ts-node": "^10.4.0",
+    "ts-node-dev": "^1.1.8",
+    "jest": "^27.0.6",
+    "@types/jest": "^27.0.2",
+    "@types/express": "^4.17.13",
+    "@types/node": "^16.11.7"
+  },
+  "keywords": [
+    "devops",
+    "development",
+    "environments",
+    "terraform",
+    "docker"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
